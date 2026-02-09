@@ -1,0 +1,61 @@
+# ReadFlow Environment Variables
+# Copy this file to .env.local and fill in your actual values
+# NEVER commit .env.local to version control
+
+# ============================================
+# REQUIRED - Supabase Configuration
+# ============================================
+# Get these from: supabase.com → Your Project → Project Settings → API
+
+# Your Supabase project URL
+NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
+
+# Supabase anonymous key (safe to expose in browser)
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key-here
+
+# Supabase service role key (SERVER SIDE ONLY - never expose to browser)
+# Use this in API routes for admin operations
+SUPABASE_SERVICE_ROLE_KEY=your-service-role-key-here
+
+# ============================================
+# OPTIONAL - API Configuration
+# ============================================
+
+# API base URL (defaults to localhost:3000 in dev, current domain in prod)
+# NEXT_PUBLIC_API_URL=http://localhost:3000
+
+# ============================================
+# OPTIONAL - Feature Flags
+# ============================================
+
+# Enable/disable analytics
+# NEXT_PUBLIC_ENABLE_ANALYTICS=true
+
+# Enable/disable offline mode (future feature)
+# NEXT_PUBLIC_ENABLE_OFFLINE=false
+
+# ============================================
+# OPTIONAL - External Services
+# ============================================
+
+# Sentry error tracking (optional, recommended for production)
+# NEXT_PUBLIC_SENTRY_DSN=https://your-sentry-dsn
+
+# Google Analytics (optional)
+# NEXT_PUBLIC_GA_ID=G-XXXXXXXXXX
+
+# ============================================
+# LOCAL DEVELOPMENT ONLY
+# ============================================
+
+# Set to "development" or "production"
+NODE_ENV=development
+
+# ============================================
+# NOTES
+# ============================================
+# - NEXT_PUBLIC_* variables are exposed to the browser
+# - Variables without NEXT_PUBLIC_* prefix are server-side only
+# - Never commit .env.local - it contains secrets
+# - Use .env.example as a template for team members
+# - On Vercel, add these secrets in Project Settings → Environment Variables
